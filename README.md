@@ -1,0 +1,2 @@
+# Syntecxhub_Intenship_Project1_Week1
+Syntecxhub Internship Projects Task1
